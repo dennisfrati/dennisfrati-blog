@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="$if(lang)$$lang$$else$it$endif$">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>$title$ · $site$</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<p class="back"><a href="index.html">← $site$</a></p>
+		<header>
+			<h1 class="title">$title$</h1>
+			<p class="author">$author$ · $prettydate$</p>
+		</header>
+		$if(abstract)$
+		<section class="abstract">
+			<p class="abstract-title">Abstract</p>
+			$abstract$
+		</section>
+		$endif$
+		$if(showtoc)$
+		<nav class="toc">
+			$table-of-contents$
+		</nav>
+		$endif$
+		<main>
+			$body$
+		</main>
+	</body>
+</html>

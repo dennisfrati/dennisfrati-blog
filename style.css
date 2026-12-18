@@ -1,0 +1,48 @@
+body {
+	max-width: 38em;
+	margin: 3em auto;
+	padding: 0 1em;
+	font-family: "Latin Modern Roman", "Times New Roman", serif;
+	font-size: 1.1em;
+	line-height: 1.5;
+	color: #111;
+	background: #fff;
+	text-align: justify;
+	hyphens: auto;
+}
+
+header { text-align: center; margin-bottom: 2em; }
+.title { font-size: 1.6em; margin-bottom: 0.2em; }
+.author { font-style: italic; margin-top: 0; }
+
+.abstract { font-size: 0.9em; margin: 0 2.5em 2em; }
+.abstract-title { text-align: center; font-weight: bold; margin-bottom: 0.3em; }
+
+.toc { font-size: 0.9em; margin-bottom: 2em; }
+.toc ul { list-style: none; padding-left: 1em; }
+
+main h1, main h2, main h3 { font-size: 1.1em; margin-top: 1.8em; }
+
+pre, code { font-family: monospace; font-size: 0.85em; }
+pre { background: #f4f4f4; padding: 0.8em; overflow-x: auto; text-align: left; }
+
+pre.ascii {
+	background: none;
+	font-size: 0.9em;
+	line-height: 1.2;
+}
+
+img { max-width: 100%; height: auto; }
+
+.footnotes { font-size: 0.85em; border-top: 1px solid #ccc; margin-top: 3em; }
+
+.back { font-size: 0.9em; }
+.index { list-style: none; padding: 0; }
+.index li { margin-bottom: 0.4em; text-align: left; }
+.date { color: #666; margin-right: 1em; white-space: nowrap; }
+
+a { color: #1a0dab; }
+
+@media (max-width: 600px) {
+	body { text-align: left; }
+}
